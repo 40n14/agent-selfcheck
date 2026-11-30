@@ -74,7 +74,7 @@ Clone or copy this repository into your agent's skills directory, for example `g
 
 - Claude Code: `~/.claude/skills/agent-selfcheck/`
 - Codex: `~/.codex/skills/agent-selfcheck/`
-- DeepSeek Harness: `~/.dsh/skills/agent-selfcheck/` (or `~/.agents/skills/agent-selfcheck/`, which it also reads)
+- DeepSeek Harness: `~/.dsh/skills/agent-selfcheck/` (or `~/.agents/skills/agent-selfcheck/`, which it also reads), or install it as a plugin: [dsh-agent-selfcheck](https://github.com/40n14/dsh-agent-selfcheck)
 - other agents that read `SKILL.md` skills: their skills folder
 
 The check covers every agent it finds on the machine, not only the one running it. What that agent reads goes to its own model provider, so if you use several agents, run the check in the one you trust with all of their files, or limit it with `--platform`.

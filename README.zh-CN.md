@@ -74,7 +74,7 @@ python scripts/selfcheck.py run --api http://127.0.0.1:5001/v1 --model 我的本
 
 - Claude Code：`~/.claude/skills/agent-selfcheck/`
 - Codex：`~/.codex/skills/agent-selfcheck/`
-- DeepSeek Harness：`~/.dsh/skills/agent-selfcheck/`（它也读 `~/.agents/skills/agent-selfcheck/`）
+- DeepSeek Harness：`~/.dsh/skills/agent-selfcheck/`（它也读 `~/.agents/skills/agent-selfcheck/`），或者装成插件：[dsh-agent-selfcheck](https://github.com/40n14/dsh-agent-selfcheck)
 - 别的认 `SKILL.md` 的 AI：放它的技能目录
 
 它会查这台电脑上找到的所有 AI，不只是正在跑它的那一个。跑它的 AI 读到的内容会发给那个 AI 自己的模型服务商。所以用好几家 AI 的话，要么在你放心让它看全部文件的那一家里跑，要么用 `--platform` 限定只查哪一家。
